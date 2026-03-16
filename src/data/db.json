@@ -1,0 +1,268 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Alexandra Chen",
+      "email": "alex@example.com",
+      "password": "password123",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face",
+      "createdAt": "2024-01-15"
+    },
+    {
+      "id": "c1d5",
+      "name": "Muniir Mohamed",
+      "email": "muniir@gmail.com",
+      "password": "123456",
+      "avatar": "https://ui-avatars.com/api/?name=Muniir%20Mohamed&background=C9A96E&color=fff",
+      "createdAt": "2026-03-14"
+    },
+    {
+      "id": "9130",
+      "name": "Yamin",
+      "email": "yaminconsultant2@gmail.com",
+      "password": "12345678",
+      "avatar": "https://ui-avatars.com/api/?name=Yamin&background=C9A96E&color=fff",
+      "createdAt": "2026-03-14"
+    },
+    {
+      "name": "Salat ahmed",
+      "email": "salat@gmail.com",
+      "password": "12345678",
+      "avatar": "https://ui-avatars.com/api/?name=Salat%20ahmed&background=C9A96E&color=fff",
+      "createdAt": "2026-03-15",
+      "id": "gQmGeKR"
+    }
+  ],
+  "admins": [
+    {
+      "id": "a1",
+      "name": "James Wellington",
+      "email": "admin@casalux.com",
+      "password": "admin123"
+    }
+  ],
+  "houses": [
+    {
+      "id": "h1",
+      "title": "The Meridian Penthouse",
+      "location": "Beverly Hills, CA",
+      "price": 12500,
+      "priceType": "month",
+      "status": "unavailable",
+      "bedrooms": 4,
+      "bathrooms": 3,
+      "area": 4200,
+      "rating": 4.9,
+      "type": "Penthouse",
+      "description": "An extraordinary penthouse suite offering sweeping panoramic views of the city skyline. Featuring floor-to-ceiling windows, a private rooftop terrace, and hand-crafted Italian marble interiors.",
+      "images": [
+        "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=800&h=500&fit=crop"
+      ],
+      "amenities": [
+        "Pool",
+        "Gym",
+        "Concierge",
+        "Rooftop Terrace",
+        "Smart Home"
+      ],
+      "createdAt": "2024-01-10"
+    },
+    {
+      "id": "h2",
+      "title": "Casa del Lago",
+      "location": "Malibu, CA",
+      "price": 8900,
+      "priceType": "month",
+      "status": "available",
+      "bedrooms": 5,
+      "bathrooms": 4,
+      "area": 5800,
+      "rating": 4.8,
+      "type": "Villa",
+      "description": "A stunning waterfront villa nestled along Malibu's pristine coastline. Private beach access, infinity pool, and breathtaking Pacific Ocean views from every room.",
+      "images": [
+        "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1631049421450-348ccd7f8949?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop"
+      ],
+      "amenities": [
+        "Private Beach",
+        "Infinity Pool",
+        "Wine Cellar",
+        "Guest House",
+        "Helipad"
+      ],
+      "createdAt": "2024-01-12"
+    },
+    {
+      "id": "h3",
+      "title": "The Grand Estate",
+      "location": "Greenwich, CT",
+      "price": 15000,
+      "priceType": "month",
+      "status": "unavailable",
+      "bedrooms": 7,
+      "bathrooms": 6,
+      "area": 9200,
+      "rating": 5,
+      "type": "Estate",
+      "description": "A magnificent Georgian manor set on 12 acres of manicured grounds. This timeless estate features a tennis court, equestrian facilities, and a fully-staffed main residence.",
+      "images": [
+        "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1581404645082-2cfa7e5a8b5b?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1571055107559-3e67626fa8be?w=800&h=500&fit=crop"
+      ],
+      "amenities": [
+        "Tennis Court",
+        "Stables",
+        "Cinema Room",
+        "Wine Cellar",
+        "Spa"
+      ],
+      "createdAt": "2024-01-08"
+    },
+    {
+      "id": "h4",
+      "title": "Park Avenue Residence",
+      "location": "Manhattan, NY",
+      "price": 18500,
+      "priceType": "month",
+      "status": "available",
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "area": 3100,
+      "rating": 4.7,
+      "type": "Apartment",
+      "description": "A pre-war masterpiece on Park Avenue with sweeping Central Park views. Meticulously renovated with original architectural details preserved alongside contemporary luxury finishes.",
+      "images": [
+        "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=500&fit=crop"
+      ],
+      "amenities": [
+        "Doorman",
+        "Fitness Center",
+        "Private Storage",
+        "Valet",
+        "Roof Deck"
+      ],
+      "createdAt": "2024-01-14"
+    },
+    {
+      "id": "h5",
+      "title": "Côte d'Azure Retreat",
+      "location": "Miami Beach, FL",
+      "price": 9750,
+      "priceType": "month",
+      "status": "available",
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "area": 4600,
+      "rating": 4.9,
+      "type": "Villa",
+      "description": "A contemporary waterfront masterpiece with direct Biscayne Bay access. The open-plan living spaces flow seamlessly to the terrace and private dock, embodying the South Florida lifestyle.",
+      "images": [
+        "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1631049421450-348ccd7f8949?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1560448204-603b3fc33ddc?w=800&h=500&fit=crop"
+      ],
+      "amenities": [
+        "Private Dock",
+        "Pool",
+        "Smart Home",
+        "Summer Kitchen",
+        "3-Car Garage"
+      ],
+      "createdAt": "2024-01-16"
+    },
+    {
+      "id": "h6",
+      "title": "The Aspen Lodge",
+      "location": "Aspen, CO",
+      "price": 22000,
+      "priceType": "month",
+      "status": "available",
+      "bedrooms": 6,
+      "bathrooms": 5,
+      "area": 7800,
+      "rating": 4.8,
+      "type": "Chalet",
+      "description": "An architecturally-remarkable mountain chalet offering ski-in/ski-out access to Aspen Mountain. Stone and timber construction with a glass atrium, heated outdoor pool, and stone fireplaces.",
+      "images": [
+        "https://images.unsplash.com/photo-1518780664697-55e3ad937233?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=800&h=500&fit=crop",
+        "https://images.unsplash.com/photo-1571055107559-3e67626fa8be?w=800&h=500&fit=crop"
+      ],
+      "amenities": [
+        "Ski-in/Ski-out",
+        "Hot Tub",
+        "Heated Pool",
+        "Cinema",
+        "Wine Room"
+      ],
+      "createdAt": "2024-01-11"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "b1",
+      "userId": "u1",
+      "houseId": "h4",
+      "houseName": "Park Avenue Residence",
+      "userName": "Alexandra Chen",
+      "userEmail": "alex@example.com",
+      "checkIn": "2024-03-01",
+      "checkOut": "2024-03-28",
+      "status": "completed",
+      "totalPrice": 18500,
+      "createdAt": "2024-02-15"
+    },
+    {
+      "id": "7f07",
+      "userId": "c1d5",
+      "houseId": "h4",
+      "houseName": "Park Avenue Residence",
+      "userName": "Muniir Mohamed",
+      "userEmail": "muniir@gmail.com",
+      "checkIn": "2026-03-19",
+      "checkOut": "2026-03-22",
+      "status": "completed",
+      "totalPrice": 18500,
+      "createdAt": "2026-03-14"
+    },
+    {
+      "userId": "gQmGeKR",
+      "houseId": "h1",
+      "houseName": "The Meridian Penthouse",
+      "userName": "Salat ahmed",
+      "userEmail": "salat@gmail.com",
+      "checkIn": "2026-03-16",
+      "checkOut": "2026-04-16",
+      "status": "pending",
+      "totalPrice": 12500,
+      "createdAt": "2026-03-15",
+      "id": "bVzYIVm"
+    }
+  ],
+  "issues": [
+    {
+      "id": "i1",
+      "userId": "u1",
+      "userName": "Alexandra Chen",
+      "houseId": "h4",
+      "houseName": "Park Avenue Residence",
+      "description": "The air conditioning in the master bedroom is not functioning properly. It emits warm air despite being set to cooling mode.",
+      "status": "pending",
+      "createdAt": "2024-02-20"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
